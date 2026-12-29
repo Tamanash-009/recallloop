@@ -4,6 +4,8 @@
 
 RecallLoop lets you create questions and concise answers, practise them without looking, and schedule another review based on how recall felt. It preserves the exact card version used in a review so later edits don't rewrite history. No account, backend, AI service, or subscription is needed.
 
+**[Open the live demo](https://recallloop-ten.vercel.app/)** · Personal portfolio project · No sign-in required
+
 ## What makes it useful
 
 - Write, edit, archive and restore topic-organized cards.
@@ -53,7 +55,7 @@ The app sends no notebook content to external endpoints. A backup contains priva
 
 ## Deployment
 
-The release archive is a fresh replacement after the earlier transient workspace became unavailable. It is not the original byte-identical source archive. Deployment, public URL, physical-device install, Firefox and Safari remain separate verification steps.
+The public static deployment uses the reviewed source and the documented build command. Physical-device install, Firefox and Safari remain separate verification steps.
 
 ## Screenshots
 

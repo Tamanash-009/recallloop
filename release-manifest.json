@@ -1,5 +1,5 @@
 {
-  "release": "fresh replacement",
+  "release": "public portfolio source",
   "app": "RecallLoop",
   "checks": {
     "model_pass": 20,
@@ -14,8 +14,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "c3f3941a4e0f53bb9d25dd9c0ca0e4f570f9a31b3c688db56742b2f1ab8480c6",
-      "bytes": 3625
+      "sha256": "f96af40bf19ed264282c46759209bc190973ddc9ee7dbc2bda0514f42befc037",
+      "bytes": 3649
     },
     {
       "path": "build.mjs",
@@ -150,5 +150,6 @@
       "path": "sw.js",
       "sha256": "99fd2f177e5daad0f4d839abd23c11ebbf4c3f61a05b9b316444b6ce443c1d2a"
     }
-  ]
+  ],
+  "live_demo": "https://recallloop-ten.vercel.app/"
 }
