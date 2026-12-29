@@ -6,6 +6,30 @@ RecallLoop lets you create questions and concise answers, practise them without 
 
 **[Open the live demo](https://recallloop-ten.vercel.app/)** · Personal portfolio project · No sign-in required
 
+## Product preview
+
+![Actual RecallLoop Today dashboard](docs/today.png)
+
+![Actual Reveal and review workflow](docs/review.png)
+
+<img src="docs/mobile.png" width="390" alt="RecallLoop mobile dashboard" />
+
+Screenshots use fictional example data.
+
+## Who it helps and why
+
+| Audience | Practical benefit |
+| --- | --- |
+| Students preparing for exams | Set up short topic-specific practice sessions and review due questions. |
+| Developers revisiting concepts | Store concise explanations and practise recall of technical topics. |
+| Self-directed learners | Keep a private backup and track the exact answer used for previous reviews. |
+
+## Try the review cycle
+
+1. Open the [live app](https://recallloop-ten.vercel.app/) and create a card or load the demo.
+2. Open a due question, try answering first, then reveal and choose Again, Good or Easy.
+3. Inspect review history, edit a card and export a backup; the prior reviewed version stays intact.
+
 ## What makes it useful
 
 - Write, edit, archive and restore topic-organized cards.
@@ -32,16 +56,15 @@ Again schedules the next card review 10 minutes later. Good doubles the prior in
 
 ## Architecture
 
-```
-UI (HTML/CSS, accessible navigation and modal)
-   │
-src/app.mjs ── state, routes, review session, local backup
-   │
-src/model.mjs ── pure scheduling, validation and snapshot functions
-   │
-Browser localStorage (private to this origin/profile)
-   │
-Static app shell and service worker (offline)
+```mermaid
+flowchart LR
+  A[Responsive UI] --> B[App state and review session]
+  B --> C[Scheduling and validation model]
+  C --> B
+  B --> D[Same-origin localStorage]
+  D --> B
+  B --> E[JSON backup and validated restore]
+  F[Service worker] --> G[Static shell for offline use]
 ```
 
 The app sends no notebook content to external endpoints. A backup contains private content; store and share it carefully. There is no cloud sync, encryption at rest, data recovery service, or cross-device synchronization. The app detects changes in another tab before saving, but browser storage is not a transactional multi-user database. Browser clearing may remove content; export regular backups.
@@ -57,15 +80,7 @@ The app sends no notebook content to external endpoints. A backup contains priva
 
 The public static deployment uses the reviewed source and the documented build command. Physical-device install, Firefox and Safari remain separate verification steps.
 
-## Screenshots
+## Versioned review history
 
-Dashboard, reveal/rating and preserved review history. These are rendered by Chromium from the local app, with fictional example data.
-
-![Today](docs/today.png)
-
-![Review](docs/review.png)
-
-![History](docs/history.png)
-
-![Mobile](docs/mobile.png)
+![Actual history view showing the preserved review snapshot](docs/history.png)
 
