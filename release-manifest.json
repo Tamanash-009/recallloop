@@ -1,0 +1,154 @@
+{
+  "release": "fresh replacement",
+  "app": "RecallLoop",
+  "checks": {
+    "model_pass": 20,
+    "browser_assertions_pass": 23,
+    "browser": "Chromium with production-style security headers"
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "c89ae6a9c363b437befd4538f916997f36b4e00bfe3acc539343f8c362269cd9",
+      "bytes": 39
+    },
+    {
+      "path": "README.md",
+      "sha256": "c3f3941a4e0f53bb9d25dd9c0ca0e4f570f9a31b3c688db56742b2f1ab8480c6",
+      "bytes": 3625
+    },
+    {
+      "path": "build.mjs",
+      "sha256": "9436d0ac38f38230647522542ae782288707186ea2811345854cbdc9eea0a9f2",
+      "bytes": 1174
+    },
+    {
+      "path": "docs/history.png",
+      "sha256": "5fb7ae47d3491d420729ec487f7a6e78ea0ecc27b9c0a007ce04e196e3e7c96b",
+      "bytes": 76951
+    },
+    {
+      "path": "docs/mobile.png",
+      "sha256": "43e37fe57d9108b0351d5c61f3814a154f38a8d08b94b2770df93c1f7aad5d97",
+      "bytes": 97294
+    },
+    {
+      "path": "docs/review.png",
+      "sha256": "dcafaa5f13fd5cc15a9061d826f96383a76450db49f34c9304936ee21ac18945",
+      "bytes": 59567
+    },
+    {
+      "path": "docs/today.png",
+      "sha256": "3226e84c20443301617c45a3239391afb967be0fa850ede8164128fca9c41a47",
+      "bytes": 128138
+    },
+    {
+      "path": "package.json",
+      "sha256": "39a529aabf0a63fc74bea4c60dd9f73e48c712bede351037eb85ba814c6f6623",
+      "bytes": 205
+    },
+    {
+      "path": "public/icon.svg",
+      "sha256": "11969ef1e2dde152afe2c6549ab2f2c22fbda56794fdd685a17fab88739ef6b9",
+      "bytes": 413
+    },
+    {
+      "path": "public/icons/icon-192.png",
+      "sha256": "ef35d1eba2f44500d560bcc17eb432275b0d42f3d8f337b758824a78f816d5de",
+      "bytes": 1439
+    },
+    {
+      "path": "public/icons/icon-512.png",
+      "sha256": "e634c8558edacfac50cea1a024d8b61dc27d3604a9ba12e6c9a345ee4fb677be",
+      "bytes": 4287
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "3850c5bd9017f8fe8dd75883184c79452ddbb401572a903b54492fdb99d5e6e4",
+      "bytes": 1685
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "sha256": "8666e9431bac9b38e42d2d5bb81ffddca53b529d7f84f8c047b2063afaf89a65",
+      "bytes": 358
+    },
+    {
+      "path": "public/styles.css",
+      "sha256": "2038146d265968c6bfdc2d2f0b68d76afcfe1527a77174b1cf1c4c9bf9a0187d",
+      "bytes": 7192
+    },
+    {
+      "path": "src/app.mjs",
+      "sha256": "94a3d8d78d47c3b6b0149a41208a99587f459ef4b10e36488bc908bf79754a40",
+      "bytes": 13577
+    },
+    {
+      "path": "src/model.mjs",
+      "sha256": "430c98b9de694998f2b75c8926de1a5b79dd1cca1420cc48adaaa92395b65855",
+      "bytes": 4236
+    },
+    {
+      "path": "tests/browser.py",
+      "sha256": "36c21860435da47e1b4b26ffb930b1fad7b6b78793823e6390b356f02b1afe20",
+      "bytes": 4073
+    },
+    {
+      "path": "tests/model.test.mjs",
+      "sha256": "f6b68cf7945250a5be522b7cb2c934e4c83dc218dcdf87892fbf8a22726eacdc",
+      "bytes": 2594
+    },
+    {
+      "path": "tests/previews.py",
+      "sha256": "57daf98ad342e11d71fd194fe2447cb09cf4fc11e07ccfb3d31460ee258446ac",
+      "bytes": 1169
+    },
+    {
+      "path": "tests/serve.py",
+      "sha256": "d3073ad1fbdef9067a2cc397eb0617f596286b18b3c4b8d3decc6afd2e040189",
+      "bytes": 461
+    },
+    {
+      "path": "vercel.json",
+      "sha256": "c026da823006be61ec44a3b099449a36fc72cb5ca3551c5e1697bfa89f9b80e5",
+      "bytes": 521
+    }
+  ],
+  "build_assets": [
+    {
+      "path": "icon.svg",
+      "sha256": "11969ef1e2dde152afe2c6549ab2f2c22fbda56794fdd685a17fab88739ef6b9"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "sha256": "ef35d1eba2f44500d560bcc17eb432275b0d42f3d8f337b758824a78f816d5de"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "sha256": "e634c8558edacfac50cea1a024d8b61dc27d3604a9ba12e6c9a345ee4fb677be"
+    },
+    {
+      "path": "index.html",
+      "sha256": "3850c5bd9017f8fe8dd75883184c79452ddbb401572a903b54492fdb99d5e6e4"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "sha256": "8666e9431bac9b38e42d2d5bb81ffddca53b529d7f84f8c047b2063afaf89a65"
+    },
+    {
+      "path": "src/app.mjs",
+      "sha256": "94a3d8d78d47c3b6b0149a41208a99587f459ef4b10e36488bc908bf79754a40"
+    },
+    {
+      "path": "src/model.mjs",
+      "sha256": "430c98b9de694998f2b75c8926de1a5b79dd1cca1420cc48adaaa92395b65855"
+    },
+    {
+      "path": "styles.css",
+      "sha256": "2038146d265968c6bfdc2d2f0b68d76afcfe1527a77174b1cf1c4c9bf9a0187d"
+    },
+    {
+      "path": "sw.js",
+      "sha256": "99fd2f177e5daad0f4d839abd23c11ebbf4c3f61a05b9b316444b6ce443c1d2a"
+    }
+  ]
+}
